@@ -52,7 +52,7 @@ class ErrorCollector(ContextDecorator, Generic[TypeVarError]):
 
     @abstractmethod
     def collect(self, error: TypeVarError) -> None:
-        """This method collects error into property."""
+        """Collect error into property."""
 
 
 class SingleErrorCollector(ErrorCollector[TypeVarError]):

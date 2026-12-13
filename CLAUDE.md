@@ -46,7 +46,7 @@ invoke clean.cache       # Remove cache files
 ## Code Standards
 
 The project enforces strict code quality standards through multiple tools:
-- **Flake8** with hacking, bugbear, and other plugins (max line length: 108)
+- **Flake8** with hacking, bugbear, and other plugins (max line length: 109, so that B950 reports lines of 120+ characters as Ruff does)
 - **Pylint** with custom configuration (max line length: 119)
 - **MyPy** with strict type checking enabled
 - **Ruff** for additional linting and import sorting (line length: 119)
