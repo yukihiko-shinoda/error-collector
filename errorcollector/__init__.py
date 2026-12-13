@@ -4,7 +4,7 @@
 
 from errorcollector.error_collector import *  # noqa: F403
 
-__version__ = "1.1.0"
+__version__ = "2.0.0"
 
 __all__ = []
 __all__ += error_collector.__all__  # type:ignore[name-defined] # noqa: F405 pylint: disable=undefined-variable
