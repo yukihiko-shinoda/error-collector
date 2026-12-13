@@ -15,7 +15,7 @@ class ErrorChecker:
         error_class_to: type[Exception],
         error_class_from: type[Exception],
     ) -> None:
-        """Checks error properties."""
+        """Check error properties."""
         # Reason: Using type() is required to check perfectly same class. pylint: disable=unidiomatic-typecheck
         assert type(error) is error_class_to
         # Reason: Using type() is required to check perfectly same class. pylint: disable=unidiomatic-typecheck
