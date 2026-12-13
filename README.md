@@ -5,7 +5,7 @@
 [![Code Coverage](https://qlty.sh/gh/yukihiko-shinoda/projects/error-collector/coverage.svg)](https://qlty.sh/gh/yukihiko-shinoda/projects/error-collector)
 [![Maintainability](https://qlty.sh/gh/yukihiko-shinoda/projects/error-collector/maintainability.svg)](https://qlty.sh/gh/yukihiko-shinoda/projects/error-collector)
 [![Dependabot](https://flat.badgen.net/github/dependabot/yukihiko-shinoda/error-collector?icon=dependabot)](https://github.com/yukihiko-shinoda/error-collector/security/dependabot)
-[![PyPI - Python Version](https://img.shields.io/pypi/pyversions/errorcollector)](https://pypi.org/project/errorcollector/)
+[![Python versions](https://img.shields.io/pypi/pyversions/errorcollector)](https://pypi.org/project/errorcollector/)
 [![X URL](https://img.shields.io/twitter/url?style=social&url=https%3A%2F%2Fgithub.com%2Fyukihiko-shinoda%2Ferror-collector)](https://x.com/intent/post?text=Error%20Collector&url=https%3A%2F%2Fpypi.org%2Fproject%2Ferrorcollector%2F&hashtags=python)
 
 Collects raised error during with statement.
