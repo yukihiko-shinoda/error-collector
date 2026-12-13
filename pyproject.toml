@@ -6,7 +6,7 @@ build-backend = "setuptools.build_meta"
 dev = [
     "bump-my-version",
     "invokelint[basic]>=0.19.0",
-    "pyvelocity; python_version >= '3.9'",
+    "pyvelocity",
     "types-setuptools",
 ]
 
@@ -15,7 +15,7 @@ name = "errorcollector"
 version = "1.1.0"
 description = "This project helps you to collect raised error during with statement."
 readme = "README.md"
-requires-python = ">=3.7"
+requires-python = ">=3.11"
 license = {file = "LICENSE"}
 keywords = ["error", "exception"]
 authors = [
@@ -32,11 +32,6 @@ classifiers = [
     "Operating System :: OS Independent",
     "Programming Language :: Python",
     "Programming Language :: Python :: 3",
-    "Programming Language :: Python :: 3.6",
-    "Programming Language :: Python :: 3.7",
-    "Programming Language :: Python :: 3.8",
-    "Programming Language :: Python :: 3.9",
-    "Programming Language :: Python :: 3.10",
     "Programming Language :: Python :: 3.11",
     "Programming Language :: Python :: 3.12",
     "Programming Language :: Python :: 3.13",

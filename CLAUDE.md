@@ -10,10 +10,11 @@ This is the **errorcollector** Python package - a utility library that helps col
 
 The codebase follows a simple, focused architecture:
 
-- **errorcollector/error_collector.py**: Core implementation with three main classes:
+- **errorcollector/error_collector.py**: Core implementation with three main classes and one helper function:
   - `ErrorCollector`: Abstract base class implementing common error collection logic as a context decorator
   - `SingleErrorCollector`: Collects a single error into an `error` property
   - `MultipleErrorCollector`: Appends errors to a provided list
+  - `build_group()`: Builds an `ExceptionGroup` (or a caller-supplied subclass via `factory`) from collected errors; returns `None` when no error was collected
 - **errorcollector/__init__.py**: Package initialization with version and exports
 
 ## Development Commands
@@ -61,6 +62,6 @@ The project enforces strict code quality standards through multiple tools:
 ## Package Configuration
 
 - **Build system**: setuptools with pyproject.toml
-- **Python support**: 3.7+
+- **Python support**: 3.11+ (`ExceptionGroup` is required)
 - **Dependencies**: None (pure Python)
 - **Type checking**: Fully typed with py.typed marker
